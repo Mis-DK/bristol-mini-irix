@@ -53,6 +53,13 @@ skrivebordet, mens du spiller. Tryk F10 (eller F12) for at slippe markoeren
 til hele skrivebordet - alle toner slippes samtidig. Naeste klik i vinduet
 laaser den igen.
 
+Tangenterne spilles med tastaturet som paa Minimoogen: den yderste hvide
+tangent til venstre er tangent 0, a spiller den foerste sorte tangent (C#)
+og z den hvide tangent efter den (D). Tasten til venstre for z - < paa et
+dansk tastatur, \ paa et amerikansk - spiller ogsaa tangent 0. Emulatoren
+videresender ikke den danske <>-tast, saa tangent 0 kan desuden spilles
+med 1.
+
 Lyden og Release-kontakten
 --------------------------
 Release-kontakten nederst til venstre i CONTROLLERS bestemmer, hvor langt

@@ -55,6 +55,12 @@ onto the desktop while you play. Press F10 (or F12) to release the pointer
 to the whole desktop - all notes are released at the same time. The next
 click in the window locks it again.
 
+The keys are played from the QWERTY keyboard as on the Minimoog: the
+outermost white key at the left is key 0, a plays the first black key (C#)
+and z the white key after it (D). The key to the left of z - < on a Danish
+keyboard, \ on a US one - also plays key 0. The emulator does not pass on
+the Danish <> key, so key 0 can also be played with 1.
+
 Sound and the Release knob
 --------------------------
 The Release knob at the lower left of CONTROLLERS sets how long the tail
