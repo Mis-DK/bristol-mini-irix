@@ -1,39 +1,56 @@
-# BristolMini - Bristol 0.60.11 til SGI O2 / IRIX 6.5
+# BristolMini - Bristol 0.60.11 for SGI O2 / IRIX 6.5
 
-Port af Bristol 0.60.11 til IRIX 6.5.22 paa en SGI O2 (RM5200, n32, MIPSpro).
-Bristol er en samling klassiske synthesizere (Mini Moog, Prophet, Hammond m.fl.),
-her pakket saa den koerer direkte paa en SGI uden Linux, JACK eller ALSA.
+Port of Bristol 0.60.11 to IRIX 6.5.22 on an SGI O2 (RM5200, n32, MIPSpro).
+Bristol is a collection of classic synthesizers (Mini Moog, Prophet, Hammond
+and others); this build runs directly on an SGI without Linux, JACK or ALSA.
 
-![Bristol mini paa IRIX 6.5-skrivebordet (SGI O2)](irix_bristol.jpg)
+![Bristol mini on the IRIX 6.5 desktop (SGI O2)](irix_bristol.jpg)
 
-## Vejledninger
+## Getting it onto a real SGI
 
+A plain IRIX 6.5 has no curl or wget, and the browsers that ship with it
+(Netscape and Mozilla) cannot do TLS 1.2, which GitHub requires today. So
+download `BristolMini-irix.tar.gz` on a PC, Mac or phone and move it to the
+SGI with ftp, scp, NFS or a CD.
+
+If you have nekoware installed (`neko_curl` and `neko_baselibs` with
+LibreSSL), the SGI can fetch it itself:
+
+```
+/usr/nekoware/bin/curl -LO \
+  https://github.com/Mis-DK/bristol-mini-irix/releases/download/v0.60.11-1/BristolMini-irix.tar.gz
+```
+
+Then unpack and start:
+
+```
+gunzip BristolMini-irix.tar.gz
+tar xf BristolMini-irix.tar
+cd BristolMini
+sh start
+```
+
+## Guides
+
+- [README.en.txt](README.en.txt) - English: requirements, keyboard layout, options
 - [README.da.txt](README.da.txt) - dansk
-- [README.en.txt](README.en.txt) - English
 
-## Hvad ligger her
+## What is here
 
-| Mappe/fil | Indhold |
+| Path | Contents |
 |---|---|
-| `src/` | Den portede Bristol 0.60.11-kilde (MIPSpro, n32), inkl. `libbristolaudio/audioEngineIRIX.c` |
-| `COPYING.GPL` | GNU General Public License version 3 (fuld tekst) |
+| `src/` | The ported Bristol 0.60.11 source (MIPSpro, n32), including `libbristolaudio/audioEngineIRIX.c` |
+| `COPYING.GPL` | GNU General Public License version 3 (full text) |
 
-Den faerdige, koereklare pakke (`BristolMini-irix.tar.gz`) ligger under
-**Releases** og indeholder `start`, `bin/bristol`, `bin/brighton` samt de
-datafiler der skal bruges.
+The ready-to-run package (`BristolMini-irix.tar.gz`) is under **Releases** and
+contains `start`, `bin/bristol`, `bin/brighton` and the data files they need.
 
-En ren IRIX 6.5 kan ikke selv hente filen fra GitHub (ingen curl/wget, og
-browserne kan ikke TLS 1.2). Hent den paa en PC/Mac og flyt den over med
-ftp, scp, NFS eller en CD - eller brug nekoware's curl. Se
-[README.da.txt](README.da.txt) / [README.en.txt](README.en.txt).
+## License
 
-Se vejledningerne for krav, installation og hvilke maskiner den er testet paa.
+Bristol is written by Nick Copeland and released under the GNU General Public
+License, version 3 or later - see `COPYING.GPL`. This port is therefore GPL-3
+as well.
 
-## Licens
+## Made by
 
-Bristol er skrevet af Nick Copeland og udgivet under GNU General Public License,
-version 3 eller senere - se `COPYING.GPL`. Denne port er derfor ogsaa GPL-3.
-
-## Lavet af
-
-Porten til IRIX er lavet af Mis_DK.
+The IRIX port was made by Mis_DK.
