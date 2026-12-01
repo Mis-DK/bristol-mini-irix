@@ -4,6 +4,8 @@ Port af Bristol 0.60.11 til IRIX 6.5.22 paa en SGI O2 (RM5200, n32, MIPSpro).
 Bristol er en samling klassiske synthesizere (Mini Moog, Prophet, Hammond m.fl.),
 her pakket saa den koerer direkte paa en SGI uden Linux, JACK eller ALSA.
 
+![Bristol mini paa IRIX 6.5-skrivebordet (SGI O2)](irix_bristol.jpg)
+
 ## Vejledninger
 
 - [README.da.txt](README.da.txt) - dansk
