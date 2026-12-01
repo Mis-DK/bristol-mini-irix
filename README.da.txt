@@ -25,6 +25,21 @@ R10000, Indy med R5000, Fuel og Tezro. Paa MIPS III-maskiner
 (Indigo2/Indy med R4000, R4400 eller R4600) kan de ikke koere.
 Lyden gaar gennem dmedia og er kun testet paa O2's indbyggede lyd.
 
+Hente filen over paa SGIn
+-------------------------
+IRIX 6.5 har hverken curl eller wget, og de browsere der foelger med
+(Netscape og Mozilla) kan ikke TLS 1.2, som GitHub kraever i dag. Hent
+derfor filen paa en PC, Mac eller telefon, og flyt den over paa SGIn med
+ftp, scp, NFS eller en CD:
+
+	BristolMini-irix.tar.gz	ligger under Releases paa GitHub
+
+Har du nekoware installeret (neko_curl og neko_baselibs med LibreSSL),
+kan SGIn ogsaa hente den selv:
+
+	/usr/nekoware/bin/curl -LO \
+	  https://github.com/Mis-DK/bristol-mini-irix/releases/download/v0.60.11-1/BristolMini-irix.tar.gz
+
 Pakke ud og start
 -----------------
 IRIX' eget tar kan ikke pakke .gz ud, saa det goeres i to trin:

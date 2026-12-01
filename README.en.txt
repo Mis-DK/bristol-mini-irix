@@ -27,6 +27,21 @@ machines (Indigo2/Indy with R4000, R4400 or R4600).
 Audio goes through dmedia and has only been tested on the O2's built-in
 audio.
 
+Getting the file onto the SGI
+-----------------------------
+IRIX 6.5 has neither curl nor wget, and the browsers that ship with it
+(Netscape and Mozilla) cannot do TLS 1.2, which GitHub requires today.
+Download the file on a PC, Mac or phone and move it to the SGI with ftp,
+scp, NFS or a CD:
+
+	BristolMini-irix.tar.gz	is under Releases on GitHub
+
+With nekoware installed (neko_curl and neko_baselibs with LibreSSL) the
+SGI can fetch it itself:
+
+	/usr/nekoware/bin/curl -LO \
+	  https://github.com/Mis-DK/bristol-mini-irix/releases/download/v0.60.11-1/BristolMini-irix.tar.gz
+
 Unpack and start
 ----------------
 IRIX's own tar cannot unpack .gz, so it takes two steps:

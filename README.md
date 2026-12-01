@@ -22,6 +22,11 @@ Den faerdige, koereklare pakke (`BristolMini-irix.tar.gz`) ligger under
 **Releases** og indeholder `start`, `bin/bristol`, `bin/brighton` samt de
 datafiler der skal bruges.
 
+En ren IRIX 6.5 kan ikke selv hente filen fra GitHub (ingen curl/wget, og
+browserne kan ikke TLS 1.2). Hent den paa en PC/Mac og flyt den over med
+ftp, scp, NFS eller en CD - eller brug nekoware's curl. Se
+[README.da.txt](README.da.txt) / [README.en.txt](README.en.txt).
+
 Se vejledningerne for krav, installation og hvilke maskiner den er testet paa.
 
 ## Licens
