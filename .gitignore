@@ -1,0 +1,4 @@
+# Faerdige arkiver og logfiler hoerer ikke i git
+*.tar
+*.tar.gz
+*.log
